@@ -9,7 +9,8 @@ A Software Developer from Turkey <img src="https://cdn3.emoji.gg/emojis/4110-tur
 
 <h1></h1>
 
-- 📫 How to reach me **cengizhnx@gmail.com**  
+🌐 **Portfolio:** [cengizhnx.dev](https://cengizhnx.dev) </br></br>
+✉️ [hello@cengizhnx.dev](mailto:hello@cengizhnx.dev)
   
 <h3 align="left">Connect with me 👨🏻‍💻</h3>  
 <p align="left">  
